@@ -27,12 +27,12 @@
         },
         "subject": {
           "type": "string",
-          "pattern": "^ztdnaid:\\s[A-F0-9]{64}$",
+          "pattern": "^ztdnaid:[A-F0-9]{64}$",
           "description": "ZTDNA identifier of the subject."
         },
         "RegPolicy": {
           "type": "string",
-          "pattern": "^ztdnaid:\\s[A-F0-9]{64}$",
+          "pattern": "^ztdnaid:[A-F0-9]{64}$",
           "description": "ZTDNA identifier of the governing regulatory policy."
         },
         "statementType": {
