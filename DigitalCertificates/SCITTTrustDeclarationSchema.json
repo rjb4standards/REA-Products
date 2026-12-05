@@ -38,7 +38,6 @@
         "statementType": {
           "type": "string",
           "format": "uri",
-          "const": "https://softwareassuranceguardian.com/statement-type/vnd.BCG.TrustDeclaration",
           "description": "Statement type identifier."
         },
         "statementVersion": {
@@ -54,14 +53,18 @@
       "required": [
         "ObjectDNAID",
         "EvidenceFileHash",
-        "EvidenceFileName",
-        "TrustLabelURL"
+        "EvidenceFileName"
       ],
       "properties": {
         "ObjectDNAID": {
           "type": "string",
           "pattern": "^[A-F0-9]{64}$",
           "description": "SHA-256 Object DNA identifier."
+        },
+        "WithdrawalReason": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Reason to Trust withdrawal."
         },
         "EvidenceFileHash": {
           "type": "string",
