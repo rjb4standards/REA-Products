@@ -52,6 +52,7 @@
       "additionalProperties": false,
       "required": [
         "ObjectDNAID",
+		"EffectiveUTC",
         "EvidenceFileHash",
         "EvidenceFileName"
       ],
@@ -60,6 +61,11 @@
           "type": "string",
           "pattern": "^[A-F0-9]{64}$",
           "description": "SHA-256 Object DNA identifier."
+        },
+		"EffectiveUTC": {
+          "type": "string",
+          "minLength": 1,
+          "description": "UTC Timestamp when updated trust status took effect"
         },
         "WithdrawalReason": {
           "type": "string",
