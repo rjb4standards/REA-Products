@@ -1,0 +1,16 @@
+{
+  "Metadata": {
+    "subjectType": "https://softwareassuranceguardian.com/object-type/PQCPUBKEY",
+    "subject": "ztdnaid:772E9936F497DBEA3F65AC2084E041E493EE5F9B83FD28E99AFCB025D6F68203",
+    "RegPolicy": "ztdnaid:98032C01A6EA042DB650077DA92D9914AFA4DBF31859F0EA549AD38600647DD8",
+    "statementType": "https://softwareassuranceguardian.com/statement-type/vnd.BCG.TrustDeclaration",
+    "statementVersion": "1.0"
+  },
+  "Statement": {
+    "ObjectDNAID": "772E9936F497DBEA3F65AC2084E041E493EE5F9B83FD28E99AFCB025D6F68203",
+    "EffectiveUTC": "2026-12-11T21:15:45.576265+00:00",
+    "EvidenceFileHash": "0E6F263A53D727EBAF84462BC960A3737D31C63FF2D469BBE415D06928676956",
+    "EvidenceFileName": "TRUST_Q/2026-12-11_20_52_03_676900_ONLINE_9b1f912c-c800-4947-8723-bca24bf02fc7_MLDSA87PublicKey_20261211.txt",
+    "TrustLabelURL": "https://softwareassuranceguardian.com/labellink/getTrustedProductLabel?ProductID=772E9936F497DBEA3F65AC2084E041E493EE5F9B83FD28E99AFCB025D6F68203&html=1"
+  }
+}
